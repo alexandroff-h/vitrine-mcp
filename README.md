@@ -4,7 +4,7 @@
 
 ![A Vitrine board with sections named hero, motion, cards and type, and pricing. A label at the bottom says Claude Code is editing this canvas.](images/agent-at-work.webp)
 
-This repo is the setup guide. Vitrine is a paid app with a free 7-day trial, and its source isn't public. The MCP server is inside the app, so there's no separate package to install.
+This repo is the setup guide. Vitrine is a paid app with a free 7-day trial, and its source isn't public. The MCP server is inside the app, so there's no separate package to install. It's listed in the official MCP Registry as `io.github.alexandroff-h/vitrine-mcp`.
 
 ## Set it up
 
@@ -51,6 +51,8 @@ For Cursor, the file is `~/.cursor/mcp.json`. If it already lists other servers,
 ```
 
 Then quit the app with ⌘Q and open it again.
+
+For Claude Desktop there's also an extension file: download [vitrine-mcp.mcpb](https://github.com/alexandroff-h/vitrine-mcp/releases/latest/download/vitrine-mcp.mcpb) and open it. It starts the server inside Vitrine and downloads nothing, so you still need the app.
 
 ### Check that it works
 
