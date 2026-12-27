@@ -1,0 +1,22 @@
+{
+  "manifest_version": "0.3",
+  "name": "vitrine",
+  "display_name": "Vitrine for Mac",
+  "version": "1.0.0",
+  "description": "Let your agent see the design references you keep in Vitrine for Mac.",
+  "long_description": "Starts the local MCP server inside Vitrine for Mac, so your agent can look at your saved pictures, read your notes, step through a video as frames and open the source of a component. You need Vitrine for Mac in your Applications folder: https://www.joinvitrine.com/download. It's a paid app with a free 7-day trial.",
+  "author": { "name": "Harry Alexandroff", "url": "https://www.joinvitrine.com" },
+  "repository": { "type": "git", "url": "https://github.com/alexandroff-h/vitrine-mcp.git" },
+  "homepage": "https://www.joinvitrine.com",
+  "documentation": "https://www.joinvitrine.com/mcp",
+  "support": "https://github.com/alexandroff-h/vitrine-mcp/issues",
+  "icon": "icon.png",
+  "server": {
+    "type": "binary",
+    "entry_point": "server/vitrine-mcp.sh",
+    "mcp_config": { "command": "/bin/sh", "args": ["${__dirname}/server/vitrine-mcp.sh"] }
+  },
+  "tools_generated": true,
+  "keywords": ["design", "design references", "moodboard", "macos"],
+  "compatibility": { "platforms": ["darwin"] }
+}
