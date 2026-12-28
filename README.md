@@ -1,5 +1,7 @@
 # Vitrine MCP: your Mac design references for Claude Code, Codex and Cursor
 
+[![Listed on mcpservers.org](https://mcpservers.org/badge.svg)](https://mcpservers.org/servers/alexandroff-h/vitrine-mcp)
+
 [Vitrine for Mac](https://www.joinvitrine.com) keeps your design references on boards: sites, screenshots, screen recordings and code components, with notes on why you saved them. It comes with a local MCP server, so Claude Code, Codex, Cursor, Claude Desktop, Grok and other MCP apps can look at those references before they build.
 
 ![A Vitrine board with sections named hero, motion, cards and type, and pricing. A label at the bottom says Claude Code is editing this canvas.](images/agent-at-work.webp)
